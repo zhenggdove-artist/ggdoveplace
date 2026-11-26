@@ -1727,7 +1727,7 @@ function renderBio() {
     <div class="bio-content">
       <h1>${escapeHtml(b.name)}</h1>
       <p class="bio-subtitle">${escapeHtml(b.subtitle)}</p>
-      <div class="bio-text">${escapeHtml(b.text)}</div>
+      <div class="bio-text">${escapeHtml(b.text).replace(/^Jun-Peng Zheng$/m, '<strong>Jun-Peng Zheng</strong>')}</div>
       ${b.cv_url ? `<a class="bio-cv-link" href="${b.cv_url}" target="_blank">Download CV \u2192</a>` : ''}
     </div>`;
 }
